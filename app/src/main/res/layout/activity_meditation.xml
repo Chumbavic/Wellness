@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_margin="10dp"
+    android:orientation="vertical">
+
+    <!--        Banner ad-->
+    <com.google.android.gms.ads.AdView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/adview2"
+        app:adSize="BANNER"
+        app:adUnitId="ca-app-pub-3940256099942544/6300978111"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/heading"
+        android:text="MEDITATION ON HEALTH ISSUES"
+        android:textColor="#FF9800"
+        android:textSize="40sp"
+        android:textStyle="normal"
+        android:textAlignment="center"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16sp"
+        card_view:cardElevation="6dp"
+        card_view:cardCornerRadius="12dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="Staying hydrated is one of the simplest and most effective ways to maintain good health.Water plays a vital role in nearly every bodily function - from regulating temperature to flushing out toxins and aiding digestion. \n\n Aim to drink at least 8 glasses of water a day and more if you're active and live in a hot climate. Even mild dehydration can cause fatigue, headaches and reduced concentration"
+            android:textSize="16sp"
+            android:textColor="#000000"/>
+
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        card_view:cardCornerRadius="12dp"
+        card_view:cardElevation="6dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="A balanced diet is key to long-term wellness. Focus on incorporating a variety of whole foods like fruits, vegetables, whole grains, lean proteins and healthy fats. \n\n Avoid processed foods that are high in sugar , salt and unhealthy oils. Eating mindfully and in moderation helps support weight management, heart health and energy levels throughout the day."
+            android:textSize="16sp"
+            android:textColor="#000000"/>
+
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>
